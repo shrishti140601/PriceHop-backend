@@ -1,0 +1,1 @@
+export const product_per_platform=5;
